@@ -18,7 +18,7 @@ AgriMivo is under active development. The source code will be published here onc
 
 ## Contact
 
-hello@agrimivo.com
+go@2africa.ai
 
 ## License
 
@@ -44,4 +44,4 @@ AgriMivo 正在开发中。第一个稳定版本就绪后，源代码会发布�
 
 ### 联系
 
-hello@agrimivo.com
+go@2africa.ai
